@@ -3,7 +3,7 @@
     "python": "3.14.6",
     "platform": "Windows-11-10.0.26300-SP0",
     "packages": {
-      "dataprof": "0.15.0",
+      "dataprof": "0.16.0",
       "pyarrow": "25.0.1",
       "adbc-driver-manager": "1.12.0",
       "adbc-driver-sqlite": "1.12.0",
@@ -448,7 +448,26 @@
         "total_count": 3,
         "null_count": 1,
         "unique_count": 2,
-        "stats": null
+        "stats": {
+          "min_datetime": "2026-01-01",
+          "max_datetime": "2026-01-02",
+          "duration_days": 1.0,
+          "year_distribution": {
+            "2026": 2
+          },
+          "month_distribution": {
+            "1": 2
+          },
+          "day_of_week_distribution": {
+            "Friday": 1,
+            "Thursday": 1
+          },
+          "largest_gap": {
+            "days": 1,
+            "from": "2026-01-01",
+            "to": "2026-01-02"
+          }
+        }
       },
       "batch_note": "small-batch run was not split, so it compares nothing",
       "status": "ok",
@@ -473,7 +492,29 @@
         "total_count": 3,
         "null_count": 1,
         "unique_count": 2,
-        "stats": null
+        "stats": {
+          "min_datetime": "2026-01-01",
+          "max_datetime": "2026-01-01",
+          "duration_days": 0.0,
+          "year_distribution": {
+            "2026": 2
+          },
+          "month_distribution": {
+            "1": 2
+          },
+          "day_of_week_distribution": {
+            "Thursday": 2
+          },
+          "hour_distribution": {
+            "10": 1,
+            "11": 1
+          },
+          "largest_gap": {
+            "days": 0,
+            "from": "2026-01-01",
+            "to": "2026-01-01"
+          }
+        }
       },
       "batch_note": "small-batch run was not split, so it compares nothing",
       "status": "ok",
@@ -498,7 +539,28 @@
         "total_count": 3,
         "null_count": 1,
         "unique_count": 1,
-        "stats": null
+        "stats": {
+          "min_datetime": "2026-01-01",
+          "max_datetime": "2026-01-01",
+          "duration_days": 0.0,
+          "year_distribution": {
+            "2026": 2
+          },
+          "month_distribution": {
+            "1": 2
+          },
+          "day_of_week_distribution": {
+            "Thursday": 2
+          },
+          "hour_distribution": {
+            "10": 2
+          },
+          "largest_gap": {
+            "days": 0,
+            "from": "2026-01-01",
+            "to": "2026-01-01"
+          }
+        }
       },
       "batch_note": "small-batch run was not split, so it compares nothing",
       "status": "ok",
@@ -1312,7 +1374,26 @@
         "total_count": 3,
         "null_count": 1,
         "unique_count": 2,
-        "stats": null
+        "stats": {
+          "min_datetime": "2026-01-01",
+          "max_datetime": "2026-01-02",
+          "duration_days": 1.0,
+          "year_distribution": {
+            "2026": 2
+          },
+          "month_distribution": {
+            "1": 2
+          },
+          "day_of_week_distribution": {
+            "Friday": 1,
+            "Thursday": 1
+          },
+          "largest_gap": {
+            "days": 1,
+            "from": "2026-01-01",
+            "to": "2026-01-02"
+          }
+        }
       },
       "status": "ok",
       "detail": ""
@@ -1338,7 +1419,29 @@
         "total_count": 3,
         "null_count": 1,
         "unique_count": 2,
-        "stats": null
+        "stats": {
+          "min_datetime": "2026-01-01",
+          "max_datetime": "2026-01-01",
+          "duration_days": 0.0,
+          "year_distribution": {
+            "2026": 2
+          },
+          "month_distribution": {
+            "1": 2
+          },
+          "day_of_week_distribution": {
+            "Thursday": 2
+          },
+          "hour_distribution": {
+            "10": 1,
+            "11": 1
+          },
+          "largest_gap": {
+            "days": 0,
+            "from": "2026-01-01",
+            "to": "2026-01-01"
+          }
+        }
       },
       "status": "ok",
       "detail": ""
@@ -1364,7 +1467,28 @@
         "total_count": 3,
         "null_count": 1,
         "unique_count": 1,
-        "stats": null
+        "stats": {
+          "min_datetime": "2026-01-01",
+          "max_datetime": "2026-01-01",
+          "duration_days": 0.0,
+          "year_distribution": {
+            "2026": 2
+          },
+          "month_distribution": {
+            "1": 2
+          },
+          "day_of_week_distribution": {
+            "Thursday": 2
+          },
+          "hour_distribution": {
+            "10": 2
+          },
+          "largest_gap": {
+            "days": 0,
+            "from": "2026-01-01",
+            "to": "2026-01-01"
+          }
+        }
       },
       "status": "ok",
       "detail": ""
@@ -1747,7 +1871,26 @@
         "total_count": 3,
         "null_count": 1,
         "unique_count": 2,
-        "stats": null
+        "stats": {
+          "min_datetime": "2026-01-01",
+          "max_datetime": "2026-01-02",
+          "duration_days": 1.0,
+          "year_distribution": {
+            "2026": 2
+          },
+          "month_distribution": {
+            "1": 2
+          },
+          "day_of_week_distribution": {
+            "Friday": 1,
+            "Thursday": 1
+          },
+          "largest_gap": {
+            "days": 1,
+            "from": "2026-01-01",
+            "to": "2026-01-02"
+          }
+        }
       },
       "status": "ok",
       "detail": ""
